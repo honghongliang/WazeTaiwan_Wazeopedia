@@ -45,6 +45,8 @@ Waze Taiwan Community is now also in Facebook!
 
 [Waze台灣道路編輯](./Waze台灣道路編輯.md)
 
+[路口、轉向與時間管制](./Waze台灣路口與轉向編輯.md)
+
 [鎖定等級](./鎖定等級.md)
 
 <div data-theme-toc="true"> </div>
