@@ -37,7 +37,7 @@ Waze Taiwan Community is now also in Facebook!
 
 [FB Page - Waze Taiwan Community](https://www.facebook.com/wazetaiwancommunity)
 
-[FB Group - Waze Taiwan](https://www.facebook.com/groups/1384300229368433)
+[FB Group - Waze Taiwan](https://www.facebook.com/wazetaiwancommunity)
 
 ## 📔  地圖編輯目錄
 
